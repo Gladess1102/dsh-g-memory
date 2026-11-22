@@ -239,9 +239,10 @@ node node_modules/dsh-g-memory/bin/dsh-g-memory.mjs build
 Where the artefacts live, in order of preference:
 
 - **Plugin Manager** (`install_bundle`) — the supported path on DSH 0.1.6+.
-- **Release zip** — every tag has a source archive attached, so the download counter
-  on the release page is the one usage signal this project has that is not a clone
-  count.
+- **Release zip** — tags up to `0.15.0` attach a source archive
+  (`dsh-g-memory-<version>.zip`). `0.15.1` and later publish only to npm and the
+  plugin manager, with no attached asset, so the release download counter covers the
+  older tags only; it is still the one usage signal here that is not a clone count.
 - **npm** — the package name is `dsh-g-memory`; `npm install -g dsh-g-memory`
   works, as does `npm install dsh-g-memory` per project.
 

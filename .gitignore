@@ -5,6 +5,9 @@ node_modules/
 .embed-checkpoint.json
 .DS_Store
 
+# gh CLI device state, written to cwd when a sandboxed child has no HOME
+.local/
+
 # Live index state (the worker writes these beside the index)
 .live-progress.json
 .index.lock

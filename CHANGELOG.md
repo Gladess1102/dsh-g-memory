@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.15.3 — 2026-12-02
+
+### Changed
+
+- **README 安装章节与 0.15.1 起的交付方式对齐**：写明 `0.15.0` 及以前的 tag 在 Release 挂 `dsh-g-memory-<version>.zip`，`0.15.1` 起只发 npm 与插件管理器、不挂附件。npm 页面上的 README 此前仍停在"每个 tag 都挂源码包"的旧说法，这次随包更新。
+- **AOCI 认知层与使用快照入库**（仓库资产，不进 npm 包）：`aoci.code.txt` 128 条、`.aoci/baseline.json`、`AGENTS.md`，以及 `reports/usage-snapshot-20261122.*` 两份运营快照。
+
+代码零改动：`lib/`、`bin/`、`scripts/` 与 0.15.2 一致，本次只同步文档与仓库认知资产。
+
 ## 0.15.2 — 2026-11-18
 
 ### Removed
